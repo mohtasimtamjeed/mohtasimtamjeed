@@ -1,5 +1,21 @@
-## Hi there 👋
+<!-- ## Hi there 👋 -->
+# Hi, I'm Tamjeed 👋 
 
+**Student and Perpetual Victim of Physics**
+📍 Based in Leipzig, Germany
+
+## 🔭 What I'm currently working on
+
+- **Master's in Physics** @ Universität Leipzig — focus on quantum technologies & computational methods
+
+---
+
+## 🧪 My background
+
+- **B.Sc. Physics** — thesis: *Protein dynamics simulations using Python*  
+  (simulation of molecular systems, data analysis, performance optimization)
+
+---
 <!--
 **mohtasimtamjeed/mohtasimtamjeed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

@@ -12,8 +12,8 @@
 
 ## 🧪 My background
 
-- **B.Sc. Physics** — thesis: *Protein dynamics simulations using Python*  
-  (simulation of molecular systems, data analysis, performance optimization)
+- **B.Sc. Physics** @ Universität Leipzig — thesis: *Protein dynamics simulations using Python*  
+  (simulation of protein molecules, statistical data analysis)
 
 ---
 <!--
